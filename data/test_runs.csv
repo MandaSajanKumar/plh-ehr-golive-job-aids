@@ -1,0 +1,18 @@
+run_id,date,release,job_aid,run_type,right_patient_confirmed,completed_correctly,time_to_find_sec,confidence_1_to_3,notes
+TR01,2026-11-15,R1,Review the Face Sheet,Normal & two-tab,Yes,Yes,30,3,
+TR02,2026-11-15,R1,Review the Face Sheet,Normal & two-tab,Yes,Yes,30,3,
+TR03,2026-11-15,R1,Validate a Patient's Insurance Record,Normal & two-tab,Yes,Yes,30,3,
+TR04,2026-11-15,R1,Update Insurance When Verification Fails,Normal & two-tab,Yes,Yes,30,3,
+TR05,2026-11-22,R2,Create or Modify a Patient Alert,Normal & two-tab,Yes,Yes,25,3,
+TR06,2026-11-22,R2,Update Patient Details,Normal & two-tab,Yes,Yes,23,3,
+TR07,2026-11-22,R2,Upload a New File to a Patient's Record,Normal & two-tab,Yes,Yes,27,3,
+TR08,2026-11-22,R2,Schedule an Appointment,Normal & two-tab,Yes,Yes,30,3,
+TR09,2026-11-22,R2,Reschedule an Appointment,Normal & two-tab,Yes,With help,30,2,Week arrows did not respond
+TR10,2026-11-22,R2,Cancel an Appointment,Normal & two-tab,Yes,Yes,30,3,
+TR11,2026-11-29,R2,Review the Face Sheet,Normal & two-tab,Yes,Yes,30,3,
+TR12,2026-11-29,R2,Create or Modify a Patient Alert,Normal & two-tab,Yes,Yes,30,3,
+TR13,2026-11-29,R2,Update Patient Details,Normal & two-tab,Yes,Yes,30,3,
+TR14,2026-11-29,R2,Validate a Patient's Insurance Record,Normal & two-tab,Yes,No,11,2,Blocked at Verify Insurance (test system connected only to a sandbox)
+TR15,2026-11-29,R2,Update Insurance When Verification Fails,Normal & two-tab,Yes,No,13,2,Blocked at Verify Insurance (test system connected only to a sandbox)
+TR16,2026-11-29,R2,Upload a New File to a Patient's Record,Normal & two-tab,Yes,Yes,21,1,Patient confirmation step missing in tested version; fixed after testing
+TR17,2026-11-29,R2,Upload a New Version of a File,Normal & two-tab,Yes,Yes,23,2,Formatting fixes needed; fixed after testing
