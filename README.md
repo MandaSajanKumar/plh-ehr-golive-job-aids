@@ -1,3 +1,5 @@
+<img src="images/plh-cloud-logo.png" alt="Porch Light Health Cloud" width="360">
+
 # EHR Go-Live Job Aids: Porch Light Health Capstone
 
 Graduate capstone (MSHI 680), M.S. Health Informatics, Regis University (Oct to Dec 2026)
